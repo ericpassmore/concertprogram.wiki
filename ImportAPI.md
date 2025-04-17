@@ -1,3 +1,11 @@
+Quick Command line example of updating a composer?
+```
+curl -X PUT https://concertprogram.vercel.app/api/composer/47 \
+-H "Authorization: Bearer ffffff" \
+-H "Content-Type: application/json" \
+-d '{"id":47,"full_name":"NewNewNew","years_active":"1970 - 1999","notes":"updates cmd line"}'
+```
+
 Why am I getting `401: No Authorization header ` error?
 You need to include the Authorization Header for PUT, POST, and DELETE requests
 ```
